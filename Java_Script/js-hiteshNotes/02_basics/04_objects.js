@@ -59,8 +59,48 @@ const userx=[
 
 //~ console.log(userx[1]);
 
-//~ console.log(Object.keys(shadicom));  //?Array of keys
-//~ console.log(Object.values(shadicom));  //?Array of values in keys
-//~ console.log(Object.entries(shadicom)); //?Array of keys:values
+//~console.log(Object.keys(shadiCom));  //? It gives output as Array of keys
+
+//~ console.log(Object.values(shadiCom));  //? Array of values in keys
+
+//~  console.log(Object.entries(shadiCom)); //? Array of keys:values
 
 //~ console.log(shadiCom.hasOwnProperty('isLoggedIn'));//it checks that the key 
+
+
+
+const course ={
+    courseName:"js in hindi",
+    price:"999",
+    courseInstructor:"kaishav"
+}
+
+
+//~ Destructure of an Object
+
+//@ console.log(course.courseInstructor)
+
+
+//!Both are same only difference is to use it 
+/*1*/ //~ const{courseInstructor}=course
+//console.log(courseInstructor)
+
+/*2*/ //~ const{courseInstructor:instructor}=course
+//console.log(instructor)
+
+
+// JSON (JavaScript Object Notation )
+/*{
+    "name":"kaishav",
+    "courseName":"js in hindi",
+    "print" : "free"
+}
+
+[
+    {},
+    {},
+    {},
+    {}
+]
+*/
+
