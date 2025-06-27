@@ -3,7 +3,7 @@ const tinderUser ={} //
 
 //~ console.log(tinderUser);
 
-//~ adding keys/values to an object
+//~ adding keys-values to an object
 tinderUser.id = "2024user1"
 tinderUser.name="jay"
 tinderUser.isLoggedIn =false
@@ -29,16 +29,17 @@ const shadiCom={
 
 
 //~ concatinating multiple objects into single
-const obj1 = {1: "a", 2: "b"}
+/*
+~(1)*/ const obj1 = {1: "a", 2: "b"}
 const obj2 = {3: "a", 4: "b"}
 const obj4 = {5: "a", 6: "b"}
 //// const obj3={obj1,obj2} //it merges two objects
 
 /*
-~(1)*/ obj3=Object.assign(obj1,obj2,obj4)
+~(2)*/ obj3=Object.assign(obj1,obj2,obj4)
 
 /*
-~(2)*/obj3={...obj1,...obj2,...obj4}
+~(3)*/obj3={...obj1,...obj2,...obj4}
 // console.log(obj3);
 
 
