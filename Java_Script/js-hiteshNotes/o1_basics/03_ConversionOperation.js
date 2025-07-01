@@ -23,24 +23,24 @@ console.log(typeof stringToNumber); // Output: number
 
 // Must Remember
 
-// let getAge="21abc"
+//~ let getAge="21abc"
 // let getAgeconvert=Number(getAge)
 // console.log(getAgeconvert); // Output: NaN
 // console.log(typeof getAgeconvert); // Output: number
 
 
-// let temp=null
+//~ let temp=null
 // let tempConvert=Number(temp)
 // console.log(tempConvert); // Output: 0
 // console.log(typeof tempConvert); // Output: number
 
 
-// let value=undefined
+//~ let value=undefined
 // let valueConvert=Number(value)
 // console.log(valueConvert); // Output: NaN
 // console.log(typeof valueConvert); // Output: number
 
-// let isStudent=true
+//~ let isStudent=true
 // let isStudentConvert=Number(isStudent)
 // console.log(isStudentConvert); // Output: 1
 // console.log(typeof isStudentConvert); // Output: number
@@ -80,8 +80,8 @@ console.log(typeof stringToNumber); // Output: number
 // Note:
 /*
 * 1. If you add a string and a number, the number will be converted to a string and concatenated with the string.
-* 2. If you add two numbers, and  a string, the string will be converted to a number and added to the number.
-* 3. If you add a string and two number, the numbers will be converted to a string and concatenated with the string.
+* 2. If you add two numbers, and  a string, The two numbers will be added and converted to a stringand concatinated with the string.
+* 3. If you add a string and two number, the numbers will be added and converted to a string and concatenated with the string.
 ? Always remember that these operations are playble tll test logical reasoning. But in real world application you should not do this.
 */
 
@@ -103,9 +103,9 @@ console.log(typeof stringToNumber); // Output: number
 //Prefix and Postfix
 let a=1
 //Postfix
-console.log(a++); // Output: 1
-console.log(a); // Output: 2
+//console.log(a++); // Output: 1
+//console.log(a); // Output: 2
 
 //Prefix
-console.log(++a); // Output: 3
-console.log(a); // Output: 3
+//console.log(++a); // Output: 3
+//console.log(a); // Output: 3
