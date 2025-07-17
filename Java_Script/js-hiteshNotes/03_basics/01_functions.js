@@ -28,8 +28,8 @@ function addTwoNumbers(number1, number2){
 
 
 /*
-
-@function loginUserMessage(username="Guest"){ //default Value 
+//default Value here username ="Guest" , loginUserMessage() gets called it runs and gives output "as Guest just loged in" but don't goes to if 
+@function loginUserMessage(username="Guest"){ 
     if(!username){
         console.log("Please enter Username");
         return
@@ -38,9 +38,10 @@ function addTwoNumbers(number1, number2){
     return `${username} just loged in`
 }*/
 
+// // loginUserMessage() gets called it runs and gives output "Please Enter Username" but don't goes to if 
 function loginUserMessage(username){ 
     if(!username){
-        console.log("Please enter Username");
+        console.log("Please Enter Username");
         return
     }
 
