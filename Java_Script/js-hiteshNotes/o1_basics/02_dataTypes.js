@@ -220,3 +220,9 @@ let obj2 = {};
 weakMap.set(obj1, "Kaishav");
 weakMap.set(obj2, 20);
 console.log(weakMap); // Output: WeakMap(2) { {} => 'Kaishav', {} => 20 }
+
+/*
+Mini Tip:
+🧠 Primitives (Number, String, Boolean, null, undefined, Symbol, BigInt) → copied by value
+
+🧠 Objects (Array, Function, Date, Object) → copied by reference*/

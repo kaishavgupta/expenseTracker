@@ -15,12 +15,18 @@ c=60
 
 //scope
 
+let x=30
 if(true){
     let x=20
     const y=30
     var z=40
+    // console.log(x)
+      
 }
 
 console.log(x)
-console.log(y)
-console.log(z)
+// console.log(y)
+// console.log(z)
+
+
+//IIFEE
