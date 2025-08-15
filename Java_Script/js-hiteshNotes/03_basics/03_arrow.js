@@ -44,10 +44,18 @@ coffee()
 //const x= () =>{}
 
 //explicit return (means return lgana padh rha hai)
-const addTwo=(num1,num2)=>{
+
+//! Always remember when you use curly bracket { } you need to return or use return keyword to explicitly return while if you use Parenthesis () then you dont have to return , the return is automatically
+
+const addTwo_Curly=(num1,num2)=>{
     return num1+num2
 }
-// console.log(addTwo(1,2))
+// console.log(addTwo_Curly(1,2))
+
+const addTwo_parenthesis=(num1,num2)=>(
+    num1+num2
+)
+// console.log(addTwo_parenthesis(1,2))
 
 
 
