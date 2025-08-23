@@ -62,3 +62,6 @@ ar.forEach(function(li){
     li.style.color='yellow'
     li.style.padding='100px'
 })
+
+
+/*Always remember HTML Collections and NodeCollections are array like properties but not actually an array */
