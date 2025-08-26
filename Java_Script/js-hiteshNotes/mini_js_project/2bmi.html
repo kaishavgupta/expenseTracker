@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <title>BMI Calculator</title>
+</head>
+
+
+<style>
+    .container {
+        width: 575px;
+        height: 825px;
+
+        background-color: #e9e9b0;
+        border: 2px solid black;
+        margin: 30px;
+        padding-left: 30px;
+    }
+
+    #height,
+    #weight {
+        width: 150px;
+        height: 25px;
+        margin-top: 30px;
+    }
+
+    #weight-guide {
+        margin-left: 75px;
+        margin-top: 25px;
+    }
+
+    #results {
+        font-size: 35px;
+        margin-left: 90px;
+        margin-top: 20px;
+        color: rgb(216, 98, 98);
+    }
+
+    button {
+        width: 150px;
+        height: 35px;
+        margin-left: 90px;
+        margin-top: 25px;
+        background-color: #fff;
+        padding: 1px 30px;
+        border-radius: 8px;
+        color: #212121;
+        text-decoration: none;
+        border: 2px solid #212121;
+
+        font-size: 25px;
+    }
+
+    h1 {
+        padding-left: 15px;
+        padding-top: 25px;
+
+    }
+
+    #weight-guide p:nth-child(2) {
+        color: orange;
+    }
+
+    #weight-guide p:nth-child(3) {
+        color: green;
+    }
+
+    #weight-guide p:nth-child(4) {
+        color: red;
+    }
+</style>
+
+<body>
+    <nav>
+        <a href="/" aria-current="page">Home</a>
+        <a target="_blank" href="https://www.nexusbinar.in">Nexus Binary</a>
+    </nav>
+
+    <div class="container">
+        <h1>BMI Calculator</h1>
+        <form>
+            <p><label>Height in CM: </label><input type="text" id="height" /></p>
+            <p><label>Weight in KG: </label><input type="text" id="weight" /></p>
+            <button>Calculate</button>
+            <div id="results"></div>
+            <div id="weight-guide">
+                <h3>BMI Weight Guide</h3>
+                <p>Under Weight = Less than 18.6</p>
+                <p>Normal Range = 18.6 and 24.9</p>
+                <p>Overweight = Greater than 24.9</p>
+            </div>
+        </form>
+    </div>
+</body>
+<script>
+    const form = document.querySelector('form')
+    form.addEventListener('submit', (e) => {
+        
+        e.preventDefault();
+
+        const height = parseInt(document.querySelector('#height').value)
+
+        const weight = parseInt(document.querySelector('#weight').value)
+
+        const results = document.querySelector('#results')
+
+        if (isNaN(height) || height <= 0 || height === '') {
+            results.innerHTML = `<span>inValid height ${height}</span>`;
+        }
+
+        else if (isNaN(weight) || weight <= 0 || weight === '') {
+            results.innerHTML = `<span>inValid weight ${weight}</span>`;
+        }
+
+        else {
+            const bmi = (weight / ((height * height) / 10000)).toFixed(2);
+            results.innerHTML = `<span>${bmi}</span>`;
+
+               let guideItems = document.querySelectorAll('#weight-guide p');
+    guideItems.forEach(p => {
+        p.style.backgroundColor = 'transparent';
+        p.style.color = ''; // reset back to CSS default
+    });
+
+        
+
+        if(bmi<18.6){
+            let p1=document.querySelector('#weight-guide p:nth-child(2)');
+            p1.style.backgroundColor='orange'
+            p1.style.width='max-content'
+            p1.style.color='white'
+        }
+        else if(bmi>18.6&&bmi<24.9){
+            let p1=document.querySelector('#weight-guide p:nth-child(3)');
+            p1.style.backgroundColor='green'
+            p1.style.width='max-content'
+            p1.style.color='white'
+        }
+        else if(bmi>24.9){
+            let p1=document.querySelector('#weight-guide p:nth-child(4)');
+            p1.style.backgroundColor='red'
+            p1.style.width='max-content'
+            p1.style.color='white'
+        }
+            
+        }
+    }
+    )
+</script>
+
+</html>

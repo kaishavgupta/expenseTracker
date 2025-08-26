@@ -28,9 +28,11 @@
     div.style.backgroundColor='orange'
     div.style.padding="12px"
     div.style.borderRadius='5px'
-    div.innerText="Chai aur code";
 
-    const addText=document.createTextNode("Chai aur code")
+    div.innerText="Chai aur code";//One of the way to add text
+
+    const addText=document.createTextNode("Chai aur code")//But one of the way to add text by creating a text node and insert it.
+    
     div.appendChild(addText)
     document.body.appendChild(div)
 

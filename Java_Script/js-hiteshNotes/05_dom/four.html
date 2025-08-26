@@ -1,0 +1,64 @@
+<!--
+ 
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white;">
+  
+    <ul class="language">
+        <li>JavaScript</li>
+    </ul>
+</body>
+
+<script>
+
+    // Here in this approach we have to traverse the dom tree then it add the node at last 
+    function addLanguage(langName){
+        const li=document.createElement('li')
+        li.innerHTML=`${langName}`
+        document.querySelector('ul').appendChild(li)
+    }
+
+    addLanguage('python')
+
+    //but here you create a li node then you insert a textnode
+
+    function OptimiseAddLanguage(language){
+        const li=document.createElement('li')
+        li.appendChild(document.createTextNode(language))
+        document.querySelector('.language').appendChild(li)
+    }
+    OptimiseAddLanguage('javaScript')
+
+
+
+    //Edit (1)
+    const secondLang = document.querySelector("li:nth-child(2)")
+    // secondLang.innerHTML="Mojo"
+    const newLi=document.createElement('li')
+    newLi.appendChild(document.createTextNode('Alpha'))
+
+    // Replace with 
+    secondLang.replaceWith(newLi)
+
+    //Replace child
+    // secondLang.parentNode.replaceChild(newLi,secondLang)
+
+
+    //Edit (2)
+
+    const firstLang=document.querySelector('li:first-child')
+    firstLang.outerHTML='<li>Typescript</li>';
+    console.log(firstLang);
+
+    //remove
+    const lastLang=document.querySelector('li:last-child')
+    lastLang.remove()
+    
+</script>
+</html>
