@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeout</title>
+</head>
+<body>
+    <h1>HELLO ZEROLPHA</h1>
+    <button id="stop">Stop</button>
+</body>
+
+<script>
+
+    const val=setTimeout(function(){
+        document.querySelector("h1").innerHTML="HELLO I'M ALPHA"
+    },2000)
+
+    let num=1
+    const even=function(num){
+        console.log("kaishav");
+        let anoNum=num
+        while(anoNum<=10){
+            console.log(anoNum);
+            anoNum+=2;
+        }
+    }
+
+    const odd= setTimeout(even , 2000,num+=2)
+    document.querySelector("#stop").addEventListener('click',function(e){
+        clearInterval(odd)
+        console.log("Hein I have been");
+        
+    })
+    
+    
+</script>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>set_Interval</title>
+</head>
+<body>
+    <h1>HELLO ZEROLPHA</h1>
+    <button id="stop">Stop</button><br>
+    <button id="start">Start</button>
+</body>
+
+<script>
+      let num=1;
+      let set_Interval;
+
+    const even=function(num){
+        console.log("kaishav");
+        let anoNum=num
+        while(anoNum<=10){
+            console.log(anoNum);
+            anoNum+=2;
+        }
+    }
+
+  
+
+    document.querySelector("#stop").addEventListener('click',()=>{
+        console.log("stop");
+
+        clearInterval(set_Interval)
+    })
+
+
+    document.querySelector("#start").addEventListener('click',()=>{
+        console.log("start");
+        
+        setInterval(even,2000,num)
+    })
+
+</script>
+</html>
