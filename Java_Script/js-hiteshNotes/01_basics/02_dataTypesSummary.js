@@ -27,3 +27,6 @@ let myFunction =function(){
 }
 console.log(myFunction.toString())
 console.log(typeof myFunction) //function oR  object function
+
+
+// To convert string into object must use JSON.parse(string_that_you_want_to_convert_into_objects)
