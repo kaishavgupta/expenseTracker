@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+    background-color: #212121;
+    color: #f1f1f1;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+section {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.countDown {
+    font-size: 72px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #e5e5e5;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.buttons button {
+    background-color: #333;
+    color: #e5e5e5;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buttons button:hover {
+    background-color: #555;
+}
+
+/* Specific button styles to match the screenshot */
+.start_btn::before {
+    content: "Start";
+}
+.stop_btn::before {
+    content: "Stop";
+}
+.clear_btn::before {
+    content: "clearTime";
+}
+.reset_btn::before {
+    content: "Reset";
+}
+.time_btn::before {
+    content: "getTime";
+}
+.resetValue {
+            color: #ff69b4; /* Pink color to match the screenshot */
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <p class="countDown">0</p>
+        <div class="buttons">
+            <button class="start_btn"></button>
+            <button class="reset_btn"></button>
+            <button class="stop_btn"></button>
+            <button class="time_btn"></button>
+            <button class="clear_btn"></button>
+        </div>
+
+        <div class="resetValue"></div>
+    </section>
+</body>
+<script src="timer.js"></script>
+</html>
