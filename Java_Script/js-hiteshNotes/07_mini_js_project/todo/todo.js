@@ -52,6 +52,8 @@ form.addEventListener('click',function(e){
 document.querySelector('.todo-item').addEventListener('click',(e)=>{
     e.preventDefault()
     let element = e.target
+
+    
     if(e.target.tagName=='BUTTON')
     {
         let deleteLocal=JSON.parse(localStorage.getItem("todo"));
@@ -59,6 +61,8 @@ document.querySelector('.todo-item').addEventListener('click',(e)=>{
         console.log(deleteLocal);
         
         let valDel=e.target.previousElementSibling.innerText
+    
+        
         
         deleteLocal=deleteLocal.filter((val)=>{
             return val !== valDel;
@@ -70,6 +74,7 @@ document.querySelector('.todo-item').addEventListener('click',(e)=>{
 
         // deleteLocal.remove()
 
+        
         e.target.parentNode.remove()
     }
     
