@@ -30,15 +30,15 @@ const userSchema = mongoose.Schema({
   },
 });
 
-userSchema.pre("save", async function (next) {
+userSchema.pre("save", async function () {
   const user = this;
-  if (!user.isModified("password")) {
-    next();
+  if (!user.isModified("password")) {// agar password modify nhi hua hai tooh aage bad jao 
+
   }
   const saltRound = 10;  
   const hash_password = await bcrypt.hash(user.password, saltRound);
   this.password = hash_password;
-  next();
+
 });
 
 
