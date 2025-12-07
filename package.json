@@ -1,5 +1,24 @@
 {
+  "name": "expensetracker",
+  "version": "1.0.0",
+  "description": "A full-stack Expense Tracker application built with a React front-end and a Node.js/Express backend.  \r Track income, expenses, categories, and maintain a clean financial overview — all in one place.",
+  "main": "index.js",
   "dependencies": {
     "js-cookie": "^3.0.5"
-  }
+  },
+  "devDependencies": {},
+  "scripts": {
+    "build":"cd frontend && npm install && npm run build && cd ../server && npm install && npm run dev "
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaishavgupta/expenseTracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kaishavgupta/expenseTracker/issues"
+  },
+  "homepage": "https://github.com/kaishavgupta/expenseTracker#readme"
 }
